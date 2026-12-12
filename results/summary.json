@@ -1,0 +1,199 @@
+{
+  "dataset": "M5 (Walmart) top-200 items x 10 stores, weekly units; forecast from 52 training weeks, backtest final 52 weeks",
+  "items": 200,
+  "stores": [
+    "CA_1",
+    "CA_2",
+    "CA_3",
+    "CA_4",
+    "TX_1",
+    "TX_2",
+    "TX_3",
+    "WI_1",
+    "WI_2",
+    "WI_3"
+  ],
+  "train_weeks": [
+    "11417",
+    "11516"
+  ],
+  "test_weeks": [
+    "11517",
+    "11616"
+  ],
+  "holding_cost_by_state": {
+    "CA": 0.12,
+    "TX": 0.08,
+    "WI": 0.06
+  },
+  "shortage_cost": 1.0,
+  "cross_fill_cost": 0.3,
+  "capacity_rule": "per-store cap = 130% of store mean weekly demand (x budget factor), shared across items for optimized policy",
+  "results": [
+    {
+      "budget_factor": 0.9,
+      "policy": "equal",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.7010944314483453,
+      "local_fill_rate": 0.6305616072192407,
+      "stockout_units": 1568781.6651923077,
+      "cross_filled_units": 370185.8148076923,
+      "total_cost": 1757611.5905019229,
+      "cost_per_demand_unit": 0.3348840080225917
+    },
+    {
+      "budget_factor": 0.9,
+      "policy": "proportional",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.7407923260758658,
+      "local_fill_rate": 0.6960175036300675,
+      "stockout_units": 1360430.4807692308,
+      "cross_filled_units": 234997.02884615387,
+      "total_cost": 1489952.1636923077,
+      "cost_per_demand_unit": 0.28388590234360245
+    },
+    {
+      "budget_factor": 0.9,
+      "policy": "optimized",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.7403850569095188,
+      "local_fill_rate": 0.6954328532077946,
+      "stockout_units": 1362568.0,
+      "cross_filled_units": 235928.0,
+      "total_cost": 1492567.57,
+      "cost_per_demand_unit": 0.2843842250399597
+    },
+    {
+      "budget_factor": 1.0,
+      "policy": "equal",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.7512458902092524,
+      "local_fill_rate": 0.673867725690346,
+      "stockout_units": 1305565.7961538462,
+      "cross_filled_units": 406113.0288461538,
+      "total_cost": 1526922.4064615385,
+      "cost_per_demand_unit": 0.2909299746193165
+    },
+    {
+      "budget_factor": 1.0,
+      "policy": "proportional",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.7958638298797878,
+      "local_fill_rate": 0.7451912075441561,
+      "stockout_units": 1071392.153846154,
+      "cross_filled_units": 265951.1538461538,
+      "total_cost": 1229624.573846154,
+      "cost_per_demand_unit": 0.23428475772345042
+    },
+    {
+      "budget_factor": 1.0,
+      "policy": "optimized",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.79576802080779,
+      "local_fill_rate": 0.7457283802989052,
+      "stockout_units": 1071895.0,
+      "cross_filled_units": 262629.0,
+      "total_cost": 1229168.3800000001,
+      "cost_per_demand_unit": 0.23419783748210654
+    },
+    {
+      "budget_factor": 1.1,
+      "policy": "equal",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.7941228332467651,
+      "local_fill_rate": 0.7122109892668483,
+      "stockout_units": 1080529.633653846,
+      "cross_filled_units": 429907.67826923076,
+      "total_cost": 1334209.3331634614,
+      "cost_per_demand_unit": 0.2542116651059036
+    },
+    {
+      "budget_factor": 1.1,
+      "policy": "proportional",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.8402923553667377,
+      "local_fill_rate": 0.7861879508564682,
+      "stockout_units": 838212.6365384613,
+      "cross_filled_units": 283962.58461538464,
+      "total_cost": 1026300.2782115383,
+      "cost_per_demand_unit": 0.19554465415423927
+    },
+    {
+      "budget_factor": 1.1,
+      "policy": "optimized",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.8408878940496176,
+      "local_fill_rate": 0.7882678574252551,
+      "stockout_units": 835087.0,
+      "cross_filled_units": 276172.0,
+      "total_cost": 1020572.0800000001,
+      "cost_per_demand_unit": 0.19445324010906906
+    },
+    {
+      "budget_factor": 1.25,
+      "policy": "equal",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.8460907122147715,
+      "local_fill_rate": 0.7616260239878537,
+      "stockout_units": 807780.4302884615,
+      "cross_filled_units": 443306.07451923075,
+      "total_cost": 1109089.1438701923,
+      "cost_per_demand_unit": 0.21131871214363646
+    },
+    {
+      "budget_factor": 1.25,
+      "policy": "proportional",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.8888321050000596,
+      "local_fill_rate": 0.8342100460670596,
+      "stockout_units": 583455.6923076923,
+      "cross_filled_units": 286679.45192307694,
+      "total_cost": 817587.1926923076,
+      "cost_per_demand_unit": 0.15577780521949708
+    },
+    {
+      "budget_factor": 1.25,
+      "policy": "optimized",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.8905708557186459,
+      "local_fill_rate": 0.838172028567079,
+      "stockout_units": 574330.0,
+      "cross_filled_units": 275011.0,
+      "total_cost": 804167.53,
+      "cost_per_demand_unit": 0.15322090900135832
+    },
+    {
+      "budget_factor": 1.5,
+      "policy": "equal",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.9065616292844936,
+      "local_fill_rate": 0.8252664643097576,
+      "stockout_units": 490403.7201923077,
+      "cross_filled_units": 426671.0884615385,
+      "total_cost": 871752.906548077,
+      "cost_per_demand_unit": 0.16609819195991726
+    },
+    {
+      "budget_factor": 1.5,
+      "policy": "proportional",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.935624181447638,
+      "local_fill_rate": 0.8876358143427426,
+      "stockout_units": 337871.26923076925,
+      "cross_filled_units": 251863.0576923077,
+      "total_cost": 653050.1257692308,
+      "cost_per_demand_unit": 0.12442797074113762
+    },
+    {
+      "budget_factor": 1.5,
+      "policy": "optimized",
+      "demand_units": 5248419.0,
+      "fill_rate": 0.9380834495111766,
+      "local_fill_rate": 0.8929534779902291,
+      "stockout_units": 324964.0,
+      "cross_filled_units": 236861.0,
+      "total_cost": 634450.39,
+      "cost_per_demand_unit": 0.12088409671560141
+    }
+  ]
+}
